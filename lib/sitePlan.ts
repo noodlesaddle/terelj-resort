@@ -21,6 +21,8 @@ export interface Building {
 
 export const METRES_TO_UNITS = 1 / 0.3675;
 export const VIEWBOX = { x: 300, y: 170, w: 640, h: 930 };
+/** Tighter crop around the buildings for phones, where the plan has to share a short screen */
+export const VIEWBOX_COMPACT = { x: 305, y: 355, w: 630, h: 715 };
 export const SITE = { lat: 47.9, lon: 107.4, utcOffset: 8 };
 
 const rad = Math.PI / 180;

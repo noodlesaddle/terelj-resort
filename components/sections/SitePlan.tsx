@@ -23,6 +23,7 @@ import {
     TREE_HEIGHT_M,
     TREE_RADIUS,
     VIEWBOX,
+    VIEWBOX_COMPACT,
     compassKey,
     polyPath,
     prismShadow,
@@ -62,6 +63,16 @@ export default function SitePlan() {
     const [date, setDate] = useState<DateKey>("mar");
     const [active, setActive] = useState<BuildingCat | null>(null);
     const [layers, setLayers] = useState<Record<Layer, boolean>>({ roads: true, paths: true, landscape: true, shadows: true });
+    const [compact, setCompact] = useState(false);
+
+    // Below the lg breakpoint the plan shares the screen with the controls, so crop it tighter
+    useEffect(() => {
+        const mq = window.matchMedia("(max-width: 1023px)");
+        const apply = () => setCompact(mq.matches);
+        apply();
+        mq.addEventListener("change", apply);
+        return () => mq.removeEventListener("change", apply);
+    }, []);
 
     // Scroll position inside the tall section drives the time of day
     useEffect(() => {
@@ -115,7 +126,7 @@ export default function SitePlan() {
         return pts.join(" ");
     }, [date]);
 
-    const { x: vx, y: vy, w: vw, h: vh } = VIEWBOX;
+    const { x: vx, y: vy, w: vw, h: vh } = compact ? VIEWBOX_COMPACT : VIEWBOX;
     const cx = vx + vw / 2;
     const cy = vy + vh / 2;
     const sunR = Math.min(vw, vh) / 2 - 36;
@@ -126,14 +137,20 @@ export default function SitePlan() {
     const toggle = (l: Layer) => setLayers((s) => ({ ...s, [l]: !s[l] }));
 
     return (
-        <section ref={sectionRef} id="siteplan" className="relative bg-stone-50" style={{ height: "320vh" }}>
-            <div className="sticky top-0 h-screen pt-20 md:pt-24 pb-4 md:pb-8 px-4 sm:px-8 md:px-16 flex flex-col">
-                <div className="max-w-7xl w-full mx-auto flex-1 min-h-0 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] gap-4 lg:gap-12">
+        <section ref={sectionRef} id="siteplan" className="relative bg-stone-50 h-[260vh] lg:h-[320vh]">
+            {/* svh = the height the phone browser actually shows, so its toolbars never cover the plan */}
+            <div className="sticky top-0 h-screen h-svh pt-[4.75rem] md:pt-24 pb-2 md:pb-8 px-3 sm:px-8 md:px-16 flex flex-col">
+                <div className="max-w-7xl w-full mx-auto flex-1 min-h-0 flex flex-col lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] gap-2 lg:gap-12">
                     {/* Plan */}
-                    <div className="relative min-h-0 order-2 lg:order-1 flex items-center justify-center">
+                    <div className="relative flex-1 min-h-0 order-2 lg:order-1 flex items-center justify-center">
+                        {active && (
+                            <p className="lg:hidden absolute top-1 left-1 z-10 rounded-full bg-white/90 border border-stone-200 px-3 py-1 text-xs text-stone-800 shadow-sm pointer-events-none">
+                                {t(`siteplan.b.${active}`)}
+                            </p>
+                        )}
                         <svg
                             viewBox={`${vx} ${vy} ${vw} ${vh}`}
-                            className="h-full w-auto max-w-full select-none"
+                            className="w-full h-full select-none"
                             role="img"
                             aria-label={t("siteplan.title")}
                             onMouseLeave={() => setActive(null)}
@@ -149,7 +166,7 @@ export default function SitePlan() {
                             </defs>
 
                             <g clipPath="url(#sp-clip)">
-                                <rect x={vx} y={vy} width={vw} height={vh} fill="#fafaf7" />
+                                <rect x={vx} y={vy} width={vw} height={vh} fill="#fafaf7" onClick={() => setActive(null)} />
                                 <path d={polyPath(SITE_BOUNDARY)} fill="#f3f1ea" stroke="#a8a29e" strokeWidth="1.2" strokeDasharray="6 4" />
 
                                 {layers.landscape && (
@@ -259,24 +276,24 @@ export default function SitePlan() {
                     </div>
 
                     {/* Panel */}
-                    <div className="order-1 lg:order-2 flex flex-col justify-center gap-3 lg:gap-4 xl:gap-5 min-w-0">
+                    <div className="order-1 lg:order-2 flex flex-col justify-center gap-2 lg:gap-4 xl:gap-5 min-w-0 shrink-0">
                         <div>
                             <p className="hidden md:block text-xs uppercase tracking-[0.2em] text-stone-500 mb-2">{t("siteplan.eyebrow")}</p>
-                            <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold tracking-tight">{t("siteplan.title")}</h2>
+                            <h2 className="text-xl md:text-4xl lg:text-5xl font-bold tracking-tight">{t("siteplan.title")}</h2>
                             <p className="hidden [@media(min-width:1024px)_and_(min-height:860px)]:block text-base text-stone-600 font-light mt-4 leading-relaxed">{t("siteplan.subtitle")}</p>
                         </div>
 
                         <div className="flex items-end justify-between gap-4">
                             <div>
                                 <p className="text-[10px] md:text-xs uppercase tracking-wider text-stone-500">{t(`siteplan.date.${date}`)}</p>
-                                <p className="text-3xl md:text-4xl xl:text-5xl font-light tabular-nums">{formatTime(hours)}</p>
+                                <p className="text-2xl md:text-4xl xl:text-5xl font-light tabular-nums leading-tight">{formatTime(hours)}</p>
                                 <p className="text-xs md:text-sm text-stone-600 mt-1">
                                     {sun.alt > 0
                                         ? `${t("siteplan.sunHeight")} ${Math.round(sun.alt)}° · ${t("siteplan.sunFrom")} ${t(`siteplan.dir.${compassKey(sun.az)}`)}`
                                         : t("siteplan.belowHorizon")}
                                 </p>
                             </div>
-                            <svg viewBox="0 0 240 110" className="w-36 md:w-56 shrink-0" aria-hidden="true">
+                            <svg viewBox="0 0 240 110" className="w-28 md:w-56 shrink-0" aria-hidden="true">
                                 <line x1="8" y1="96" x2="232" y2="96" stroke="#a8a29e" />
                                 <polyline points={dial} fill="none" stroke="#f59e0b" strokeOpacity="0.5" strokeDasharray="3 4" strokeWidth="1.5" />
                                 {sun.alt > 0 && <circle cx={r1(azToX(sun.az))} cy={r1(altToY(sun.alt))} r="10" fill="#f59e0b" />}
@@ -301,7 +318,7 @@ export default function SitePlan() {
                             />
                             <div className="relative h-4 text-[10px] md:text-xs text-stone-500 tabular-nums">
                                 {STUDY_TIMES.map((h) => (
-                                    <span key={h} className="absolute -translate-x-1/2" style={{ left: `${((h - START) / (END - START)) * 100}%` }}>
+                                    <span key={h} className={`absolute ${h === START ? "" : h === END ? "-translate-x-full" : "-translate-x-1/2"}`} style={{ left: `${((h - START) / (END - START)) * 100}%` }}>
                                         {h}:00
                                     </span>
                                 ))}
@@ -314,7 +331,7 @@ export default function SitePlan() {
                                     key={d}
                                     onClick={() => setDate(d)}
                                     aria-pressed={date === d}
-                                    className={`px-3 py-1.5 text-xs md:text-sm rounded-full border transition-colors ${date === d ? "bg-stone-900 text-white border-stone-900" : "border-stone-300 text-stone-700 hover:border-stone-500"
+                                    className={`px-3 py-1 md:py-1.5 text-xs md:text-sm rounded-full border transition-colors ${date === d ? "bg-stone-900 text-white border-stone-900" : "border-stone-300 text-stone-700 hover:border-stone-500"
                                         }`}
                                 >
                                     {t(`siteplan.date.${d}`)}
@@ -348,7 +365,7 @@ export default function SitePlan() {
                             ))}
                         </ul>
 
-                        <p className="text-xs md:text-sm text-stone-800 min-h-[1.25rem]">
+                        <p className="hidden lg:block text-xs md:text-sm text-stone-800 min-h-[1.25rem]">
                             {active ? t(`siteplan.b.${active}`) : <span className="text-stone-500">{t("siteplan.hint")}</span>}
                         </p>
 
