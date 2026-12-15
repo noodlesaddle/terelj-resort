@@ -6,7 +6,6 @@ import {
     BUILDINGS,
     BUILDING_CATS,
     BuildingCat,
-    CANOPY,
     COMPOUND,
     COURT,
     DATES,
@@ -234,7 +233,6 @@ export default function SitePlan() {
                                             />
                                         );
                                     })}
-                                    <path d={CANOPY} fill={active === "mainA" ? "#c9a46c" : "#ebe7e1"} stroke="#57534e" strokeWidth="1.1" />
                                 </g>
 
                                 {dusk > 0 && <rect x={vx} y={vy} width={vw} height={vh} fill="#0f172a" opacity={dusk} pointerEvents="none" />}

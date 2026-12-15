@@ -45,6 +45,30 @@ function rect(cx: number, cy: number, w: number, h: number, deg: number): Pt[] {
     );
 }
 
+// Main building grid, traced from the sketch: origin at the north-west corner of the west bar,
+// u runs along the building (east-north-east), v across it (south-south-east)
+const MAIN_ORIGIN: Pt = [400, 810];
+const MAIN_ANGLE = -14.5;
+
+function mainPt(u: number, v: number): Pt {
+    return transform([[u, v]], MAIN_ORIGIN[0], MAIN_ORIGIN[1], MAIN_ANGLE)[0];
+}
+
+/** Rectangle on the main building grid, from u0..u1 along and v0..v1 across. */
+function mainRect(u0: number, u1: number, v0: number, v1: number): Pt[] {
+    return [mainPt(u0, v0), mainPt(u1, v0), mainPt(u1, v1), mainPt(u0, v1)];
+}
+
+/** Half-disc on the north side of a line v = cv on the main building grid. */
+function mainArc(cu: number, cv: number, r: number, steps = 16): Pt[] {
+    const pts: Pt[] = [];
+    for (let i = 0; i <= steps; i++) {
+        const a = Math.PI + (i / steps) * Math.PI;
+        pts.push(mainPt(cu + r * Math.cos(a), cv + r * Math.sin(a)));
+    }
+    return pts;
+}
+
 // Stepped villa footprint (≈19 m × 12 m)
 const VILLA: Pt[] = [
     [-26, -6], [-12, -6], [-12, -16], [8, -16], [8, -10], [26, -10],
@@ -66,14 +90,16 @@ const villaCentres: Pt[] = [
 export const BUILDINGS: Building[] = [
     ...guestCentres.map(([x, y]) => ({ cat: "guest" as const, pts: transform(VILLA_MIRROR, x, y, ROW_ANGLE), h: 7 })),
     ...villaCentres.map(([x, y]) => ({ cat: "villa" as const, pts: transform(VILLA, x, y, ROW_ANGLE), h: 7 })),
-    // Main building – Block B
-    { cat: "mainB", pts: [[470, 755], [529, 741], [541, 792], [480, 807]], h: 9 },
-    { cat: "mainB", pts: [[400, 811], [478, 794], [482, 813], [406, 829]], h: 9 },
-    { cat: "mainB", pts: [[415, 829], [449, 821], [460, 872], [427, 882]], h: 9 },
-    // Main building – Block A
-    { cat: "mainA", pts: [[425, 884], [558, 850], [564, 878], [433, 915]], h: 12 },
-    { cat: "mainA", pts: [[544, 784], [574, 778], [591, 880], [570, 884]], h: 12 },
-    { cat: "mainA", pts: [[584, 813], [658, 796], [664, 827], [587, 837]], h: 8 },
+    // Main building: every block sits on one grid aligned with the sketch
+    // Block B (north wing, west bar, west wing)
+    { cat: "mainB", pts: mainRect(78, 138, -38, 20), h: 9 },
+    { cat: "mainB", pts: mainRect(0, 78, 0, 18), h: 9 },
+    { cat: "mainB", pts: mainRect(11, 44, 18, 77), h: 9 },
+    // Block A (south bar, spine, east wing, semicircular pavilion)
+    { cat: "mainA", pts: mainRect(6, 142, 77, 110), h: 12 },
+    { cat: "mainA", pts: mainRect(148, 167, 8, 114), h: 12 },
+    { cat: "mainA", pts: mainRect(173, 252, 50, 81), h: 8 },
+    { cat: "mainA", pts: mainArc(242, 50, 22), h: 5 },
     // Clubhouse
     { cat: "club", pts: rect(589, 406, 34, 34, 35), h: 6 },
     // Staff housing (2 blocks, 21.8 × 6.8 m)
@@ -85,9 +111,6 @@ export const BUILDINGS: Building[] = [
 ];
 
 export const BUILDING_CATS: BuildingCat[] = ["villa", "guest", "club", "mainA", "mainB", "staff", "utility"];
-
-// Semi-circular canopy on the north side of the east wing
-export const CANOPY = "M 626 802 A 20 20 0 0 1 666 794 Z";
 
 export const SITE_BOUNDARY: Pt[] = [
     [434, 194], [719, 105], [786, 271], [831, 502], [879, 678], [754, 988],
@@ -138,8 +161,9 @@ export const DRIVES: string[] = ["M 566 526 L 601 682", "M 700 496 L 735 653"];
 
 export const LAWNS: Pt[][] = [
     [[604, 449], [650, 398], [661, 480], [620, 492]],
-    [[449, 819], [552, 796], [562, 847], [460, 872]],
-    [[600, 755], [665, 740], [686, 815], [664, 826], [658, 796], [610, 806]],
+    // Main building courtyard and east garden
+    mainRect(44, 148, 18, 77),
+    mainRect(213, 271, 4, 50),
 ];
 
 export const PLAY_AREA: Pt[] = [[650, 398], [802, 355], [805, 445], [661, 480]];
