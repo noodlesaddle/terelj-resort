@@ -3,6 +3,7 @@ import PropertyHero from "@/components/sections/PropertyHero";
 import PropertyGallery from "@/components/sections/PropertyGallery";
 import DarkIntro from "@/components/sections/DarkIntro";
 import FloorPlan from "@/components/sections/FloorPlan";
+import SitePlan from "@/components/sections/SitePlan";
 import PropertySpecs from "@/components/sections/PropertySpecs";
 import Wellness from "@/components/sections/Wellness";
 import WhyMongolia from "@/components/sections/WhyMongolia";
@@ -50,6 +51,7 @@ export default function Home() {
       <DarkIntro />
       <PropertySpecs />
       <Wellness />
+      <SitePlan />
       <FloorPlan />
       <WhyMongolia />
       <Investment />
