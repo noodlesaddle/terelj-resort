@@ -328,10 +328,6 @@ const translations = {
         "gpage.17": "Distant Massing",
         "gpage.18": "Cross-Section",
         "gpage.19": "Corridor",
-        "gpage.20": "Modern Villa Approach",
-        "gpage.21": "Architectural Courtyard",
-        "gpage.22": "Contemporary Residence",
-        "gpage.23": "Villa Exterior",
 
         // Home gallery cards
         "gallery.1.title": "Courtyard Sanctuary",
@@ -350,10 +346,6 @@ const translations = {
         "gallery.7.desc": "As evening falls, warm interior lights glow through windows\nwhile integrated landscape lighting\nilluminates the central courtyard.",
         "gallery.8.title": "Courtyard from Above",
         "gallery.8.desc": "Buildings gather around a sheltered, planted courtyard\nunder long pitched roofs, with open grassland\nand forested mountains beyond.",
-        "gallery.9.title": "Private Villa",
-        "gallery.9.desc": "A private villa on its own grassland plot,\nwith clean lines, full-height glazing\nand a view of the mountains.",
-        "gallery.10.title": "Villa Exterior",
-        "gallery.10.desc": "Timber, white render and dark standing-seam roofs:\na quiet palette that lets\nthe landscape do the talking.",
 
         // Contact
         "contact.title": "Ready to Invest in\nMongolia's Future?",
@@ -678,10 +670,6 @@ const translations = {
         "gpage.17": "遠景マッシング",
         "gpage.18": "断面図",
         "gpage.19": "コリドー",
-        "gpage.20": "モダンヴィラへのアプローチ",
-        "gpage.21": "建築的中庭",
-        "gpage.22": "コンテンポラリーな住居",
-        "gpage.23": "ヴィラ外観",
 
         // Home gallery cards
         "gallery.1.title": "中庭の聖域",
@@ -700,10 +688,6 @@ const translations = {
         "gallery.7.desc": "夕暮れ時、窓から温かな室内の光が輝き、\n統合された景観照明が\n中央の中庭を照らし出す。",
         "gallery.8.title": "上空から見た中庭",
         "gallery.8.desc": "長い切妻屋根の下、建物が植栽された中庭を囲み、\nその先に広がる草原と\n森に覆われた山々。",
-        "gallery.9.title": "プライベートヴィラ",
-        "gallery.9.desc": "草原の専用区画に建つプライベートヴィラ。\nすっきりとした線、全面ガラス、\nそして山々の眺め。",
-        "gallery.10.title": "ヴィラ外観",
-        "gallery.10.desc": "木材、白い塗り壁、濃色の金属屋根。\n景観を主役にする\n静かな素材構成。",
 
         // Contact
         "contact.title": "モンゴルの未来への\n投資をご検討ですか？",
@@ -1028,10 +1012,6 @@ const translations = {
         "gpage.17": "远景体量",
         "gpage.18": "剖面图",
         "gpage.19": "走廊",
-        "gpage.20": "现代别墅入口",
-        "gpage.21": "建筑庭院",
-        "gpage.22": "当代住宅",
-        "gpage.23": "别墅外观",
 
         // Home gallery cards
         "gallery.1.title": "庭院圣所",
@@ -1050,10 +1030,6 @@ const translations = {
         "gallery.7.desc": "夜幕降临，温暖的室内灯光\n透过窗户投射而出，\n景观灯照亮中央庭院。",
         "gallery.8.title": "俯瞰庭院",
         "gallery.8.desc": "建筑在长坡屋顶下围合出避风的绿化庭院，\n远处是开阔草原\n与森林覆盖的群山。",
-        "gallery.9.title": "私人别墅",
-        "gallery.9.desc": "坐落于独立草地地块上的私人别墅，\n线条简洁，落地玻璃\n尽览群山。",
-        "gallery.10.title": "别墅外观",
-        "gallery.10.desc": "木材、白色抹灰与深色直立锁边屋面：\n低调的材质组合，\n让风景成为主角。",
 
         // Contact
         "contact.title": "准备好投资\n蒙古国的未来了吗？",
