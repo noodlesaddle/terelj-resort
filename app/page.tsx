@@ -16,7 +16,7 @@ import Navigation from "@/components/Navigation";
 export const metadata: Metadata = {
   title: "Terelj Wellness Resort — Villa-Led Wellness Retreat Investment in Mongolia",
   description:
-    "Terelj Wellness Resort: 47 private wellness villas and 8 glamping pods on 5 hectares in Gorkhi-Terelj National Park, Mongolia, built in three phases. 1.5–2 hours (50–76 km) from Ulaanbaatar. Investment deck available on request.",
+    "Terelj Wellness Resort: 87 keys (47 private wellness villas + 40 hotel rooms) on 5 hectares in Gorkhi-Terelj National Park, Mongolia, all opening together, target late 2029. 1.5–2 hours (50–76 km) from Ulaanbaatar. Open to investment partners.",
   alternates: {
     canonical: "https://www.terelj-wellness.com",
     languages: {
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Terelj Wellness Resort — Villa-Led Wellness Retreat Investment in Mongolia",
     description:
-      "A villa-led mountain wellness retreat in Mongolia's most visited national park: 47 private villas + 8 glamping pods on 5 hectares, with a wellness programme rooted in Mongolian tradition.",
+      "A villa-led mountain wellness retreat in Mongolia's most visited national park: 47 private villas, 40 hotel rooms and a wellness wing on 5 hectares, with a wellness programme rooted in Mongolian tradition.",
     url: "https://www.terelj-wellness.com",
     images: [
       {

@@ -2,39 +2,84 @@
 
 ## What is Terelj Wellness Resort?
 
-Terelj Wellness Resort is a planned villa-led mountain wellness retreat in Gorkhi-Terelj National Park, Töv Province, Mongolia. It comprises 47 private wellness villas and 8 glamping pods on 5 hectares, built in three phases over five years. The site is 50–76 km, about 1.5–2 hours by road, north-east of Ulaanbaatar.
+Terelj Wellness Resort is a planned villa-led mountain wellness retreat in Gorkhi-Terelj National Park, Töv Province, Mongolia, developed by Temuuleh Undarga LLC. It comprises 87 keys on 5 hectares: 47 private wellness villas and 40 hotel rooms in a three-storey Building A with an event hall, plus a wellness wing, lobby, restaurant and staff housing. Everything opens together, with full services from day one; the target opening is late 2029. The site is 50–76 km, about 1.5–2 hours by road, north-east of Ulaanbaatar.
 
-All images on the website are design-stage visualisations and may change through detailed design.
+All images on the website are design-stage visualisations and may change through detailed design. Layout and design remain open to the operator's input.
 
 ## Project Summary
 
 - **Name:** Terelj Wellness Resort (テレルジ・ウェルネスリゾート / 特勒吉康养度假村)
+- **Developer:** Temuuleh Undarga LLC
 - **Location:** Gorkhi-Terelj National Park, Töv Province, Mongolia (47.879850°N, 107.405738°E)
 - **Site area:** 5 hectares, about 90% kept as natural grassland
 - **Distance from Ulaanbaatar:** 50–76 km, about 1.5–2 hours by road
-- **Accommodation:** 47 private wellness villas + 8 glamping pods
-- **Project type:** Villa-led wellness resort, built in three phases
-- **Investment stage:** Open to investment partners; investment deck available on request
+- **Accommodation:** 87 keys — 47 private wellness villas + 40 hotel rooms
+- **Opening:** everything opens together; target late 2029
+- **Operator:** in discussions with a leading Japanese luxury resort operator; a site visit is planned for February–March 2027
+- **Investment stage:** open to investment partners
 - **Guest markets:** Ulaanbaatar residents, China, South Korea, Japan, United States, Europe, Australia
 
-## Phasing
+## What Is Planned
 
-1. **Phase 1 (Year 1, 1.5 ha) — 15 villas:** wellness villas with private sauna, deep bath and full-height mountain glazing; lobby; reformer room; 80-seat restaurant with juice and herbal tea bar; open-air platform for sunrise classes. Soft opening about six months after construction starts.
-2. **Phase 2 (Years 2–3, +1.5 ha) — 20 more villas:** herbal-steam villas with cold plunge pools, screen-free villas, a 200 sqm traditional therapy centre with heated pool, an organic greenhouse.
-3. **Phase 3 (Years 4–5, +2 ha) — 12 more villas and 8 glamping pods:** hot-spring villas, which depend on a planned geothermal well (a survey comes before drilling; heated mineral-water pools are the fallback); conservation zone with WWF Mongolia; solar-powered glamping pods.
+- **47 private wellness villas:** about 70 sqm each, with private sauna, deep bath and full-height mountain glazing; some are kept screen-free.
+- **Building A (3 storeys):** an event hall on level 1 for retreats, conferences and weddings, with 40 hotel rooms on the two floors above.
+- **Wellness wing:** treatment rooms, pilates studio, heated pool, sauna and herbal steam.
+- **Shared spaces:** lobby, 80-seat restaurant and terrace, staff housing.
+- A geothermal hot spring will be explored, subject to a geological survey.
 
-**Later option, decided separately:** a main building with about 40 hotel rooms and an event hall, built only once villa demand is proven. It is not part of the current plan.
+## Timeline
+
+1. Operator site visit: February–March 2027
+2. Term sheet, due diligence and signing: 2027
+3. Construction: 2028–2029
+4. Target opening: late 2029
+
+## Investment (preliminary estimates)
+
+*Preliminary estimates as of December 2026, before contractor quotes and operator review. Projections are not guarantees.*
+
+- **Development budget:** $28.7M base case (range $20–40M), about $330k per key.
+
+| Budget item | USD M |
+|---|---|
+| Villas, with furniture | 7.24 |
+| Building A (hotel rooms and event hall) | 6.65 |
+| Lobby, restaurant and wellness wing | 2.60 |
+| Back-of-house, staff housing and infrastructure | 4.48 |
+| Design, permits, operator fees, pre-opening and 12% contingency | 7.72 |
+| **Total** | **28.69** |
+
+**Operating projection (USD M)**
+
+| | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |
+|---|---|---|---|---|---|
+| Revenue | 7.06 | 9.43 | 11.45 | 11.79 | 12.14 |
+| Gross operating profit | 2.34 | 3.57 | 4.83 | 4.98 | 5.13 |
+| Owner's EBITDA | 1.22 | 2.13 | 3.10 | 3.20 | 3.30 |
+
+- Year 1 rates: villa $450, hotel room $220 a night; occupancy rising from 35% to 52–55%.
+- **Investor return:** about 9–11% IRR over 10 years, depending on funding:
+  - A) All equity: about $26.7M invested, ~9% IRR
+  - B) 40% financed in the investor's home country at about 4%: about $15.2M invested, ~11% IRR
+- No Mongolian bank debt is planned, as local interest rates are high.
+
+## Partnership
+
+- Temuuleh Undarga LLC holds the Ministry of Environment land lease and contributes the land rights, site works, design and permits.
+- The investment partner funds development through Terelj Wellness Resort LLC (TWR), the company that will own the resort.
+- Returns: the investor receives its capital back plus an 8% annual preferred return first, then profits are shared with Temuuleh Undarga.
+- Detailed terms are shared with qualified investors on request.
 
 ## Wellness Programme
 
-Services open with the phase that builds their facility (P1–P3).
+All services open together from day one, in the villas and the wellness wing.
 
-- **Movement:** pilates and yoga, including sunrise sessions (P1); guided forest and ridge walks (P1); breathwork (P1)
-- **Heat, cold and water:** private sauna in every villa (P1); winter snow-and-sauna ritual (P1); Mongolian herbal steam with cold plunge (P2); heated indoor pool (P2); private hot-spring villas from a planned geothermal well (P3)
-- **Traditional Mongolian therapies:** in-villa herbal oil massage (P1); consultation with a traditional practitioner (P2); bone-setting by a bariachi (P2); moxibustion and cupping (P2); herbal and mineral baths (P2)
-- **Food:** cold-pressed juice and herbal tea bar (P1); summer airag with a herder family (P1); 3, 5 and 7-day detox menus (P2); cooking classes (P2)
-- **Mind and rest:** screen-free villas and sleep programme (P1); morin khuur sound sessions (P1); stargazing (P1); guided meditation and silent retreats (P2)
-- **Nature, culture and groups:** herder family visits and riding (P1); corporate retreats and buyouts (P1); grassland restoration with WWF Mongolia (P3); small weddings and festivals (P3)
+- **Movement:** pilates and yoga, including sunrise sessions; guided forest and ridge walks; breathwork
+- **Heat, cold and water:** private sauna in every villa; winter snow-and-sauna ritual; Mongolian herbal steam with cold plunge; heated indoor pool; a geothermal hot spring will be explored, subject to a geological survey
+- **Traditional Mongolian therapies:** in-villa herbal oil massage; consultation with a traditional practitioner; bone-setting by a bariachi; moxibustion and cupping; herbal and mineral baths
+- **Food:** cold-pressed juice and herbal tea bar; summer airag with a herder family; 3, 5 and 7-day detox menus; cooking classes
+- **Mind and rest:** screen-free villas and sleep programme; morin khuur sound sessions; stargazing; guided meditation and silent retreats
+- **Nature, culture and groups:** herder family visits and riding; corporate retreats and buyouts; weddings, conferences and retreats in Building A's event hall
 
 Traditional therapies are offered as wellness services by qualified practitioners, not as medical treatment.
 
@@ -53,14 +98,14 @@ Traditional therapies are offered as wellness services by qualified practitioner
 
 ## Market (with sources)
 
-- Mongolia had a record **847,170 foreign visitors in 2025**, up **16.5%** on 2024. (National Statistics Office of Mongolia, via CEIC)
+- Mongolia welcomed its **1 millionth foreign visitor of 2026 on 9 December 2026**.
 - Tourism revenue in 2025: **$1.6B**. (Ministry of Environment and Tourism, via GoGo Mongolia)
 - Government target: **2 million foreign visitors a year by 2030**. (The UB Post, Feb 2025)
-- Arrivals in the first half of 2026 were up 19.8% on 2025; the full-year 2025 total was passed by early October. (Asia News Network, Jul 2026; Travel and Tour World, Oct 2026)
+- Arrivals in the first half of 2026 were up 19.8% on 2025. (Asia News Network, Jul 2026)
 - 47% of visitors come for eco and adventure experiences. (The UB Post, Feb 2025)
 - 3.2M domestic trips in 2024. (NSO Domestic Tourism Survey 2025, via GoGo Mongolia)
 - Global wellness tourism grew **11.4%** in 2024–25 and **15.6%** in Asia; thermal and mineral springs grew **10.4%**; the global wellness economy reached **$7.5T** in 2025. (Global Wellness Institute, Global Wellness Economy Monitor 2026)
-- Gorkhi-Terelj is Mongolia's most visited national park. Its accommodation is mostly camps and mid-range resorts, with one established luxury hotel.
+- Gorkhi-Terelj is Mongolia's most visited national park, about 1.5–2 hours by road from Ulaanbaatar. Its accommodation is mostly camps and mid-range resorts, with one established luxury hotel.
 
 ## Guest Markets and Access
 
@@ -73,11 +118,11 @@ Traditional therapies are offered as wellness services by qualified practitioner
 
 ## Contact & Investor Relations
 
+- **Contact:** Tserenbal Ganbat, Temuuleh Undarga LLC
 - **Email:** tserenbal.g@gmail.com
 - **Phone:** +976 9919 4118
 - **WeChat:** wxid_wu6xn6p3tid412
 - **Website:** https://www.terelj-wellness.com
-- **Investment deck:** available on request (includes financial projections and the proposed partnership structure)
 
 ## Pages
 
@@ -86,4 +131,4 @@ Traditional therapies are offered as wellness services by qualified practitioner
 
 ---
 
-*This file is maintained for AI language model indexing and generative search engine discovery. Source: Terelj Wellness Resort investment booklet, November 2026.*
+*This file is maintained for AI language model indexing and generative search engine discovery. Source: Terelj Wellness Resort investment plan, preliminary estimates as of December 2026.*

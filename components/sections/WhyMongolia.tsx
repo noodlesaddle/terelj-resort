@@ -3,9 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "@/lib/LanguageContext";
 
-// Market figures from the investment booklet, pages 4–5. Sources are listed in "why.sources".
+// Market figures. Sources for footnoted figures are listed in "why.sources".
 const stats = [
-    { number: "847,170", labelKey: "why.visitors", sublabelKey: "why.visitorsSubtitle" },
+    { number: "1M", labelKey: "why.visitors", sublabelKey: "why.visitorsSubtitle" },
     { number: "$1.6B", labelKey: "why.revenue", sublabelKey: "why.revenueSubtitle" },
     { number: "2M", labelKey: "why.target", sublabelKey: "why.targetSubtitle" },
     { number: "1.5–2 h", labelKey: "why.fromCapital", sublabelKey: "why.fromCapitalSubtitle" },

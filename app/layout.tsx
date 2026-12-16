@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: "%s | Terelj Wellness Resort",
   },
   description:
-    "Terelj Wellness Resort is a villa-led mountain wellness retreat in Gorkhi-Terelj National Park, Mongolia: 47 private villas and 8 glamping pods on 5 hectares, built in three phases, 1.5–2 hours from Ulaanbaatar. Investment deck available on request.",
+    "Terelj Wellness Resort is a villa-led mountain wellness retreat in Gorkhi-Terelj National Park, Mongolia: 87 keys (47 private villas + 40 hotel rooms) on 5 hectares, target opening late 2029, 1.5–2 hours from Ulaanbaatar. Open to investment partners.",
   keywords: [
     // English — investment focus
     "Terelj Wellness Resort",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     siteName: "Terelj Wellness Resort",
     title: "Terelj Wellness Resort — Villa-Led Wellness Retreat Investment in Mongolia",
     description:
-      "47 private wellness villas and 8 glamping pods on 5 hectares in Mongolia's most visited national park, built in three phases. 1.5–2 hours from Ulaanbaatar.",
+      "47 private wellness villas and 40 hotel rooms on 5 hectares in Mongolia's most visited national park, all opening together in late 2029. 1.5–2 hours from Ulaanbaatar.",
     images: [
       {
         url: `/renders/Scene 2.png`,
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Terelj Wellness Resort — Villa-Led Wellness Retreat Investment in Mongolia",
     description:
-      "A villa-led mountain wellness retreat in Gorkhi-Terelj National Park, Mongolia: 47 private villas + 8 glamping pods, built in three phases.",
+      "A villa-led mountain wellness retreat in Gorkhi-Terelj National Park, Mongolia: 47 private villas + 40 hotel rooms, target opening late 2029.",
     images: [`/renders/Scene 2.png`],
   },
   verification: {
@@ -90,8 +90,8 @@ export const metadata: Metadata = {
 };
 
 // JSON-LD Structured Data
-// Source of truth: Terelj Wellness Resort investment booklet (November 2026).
-// Investment amount, deal structure and financial projections are intentionally omitted.
+// Source of truth: current investment plan (preliminary estimates, December 2026).
+// Profit split, land rent and fee percentages are intentionally omitted.
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -102,7 +102,7 @@ const jsonLd = {
       alternateName: ["テレルジ・ウェルネスリゾート", "特勒吉康养度假村"],
       url: BASE_URL,
       description:
-        "Planned villa-led mountain wellness retreat in Gorkhi-Terelj National Park, Mongolia: 47 private wellness villas and 8 glamping pods on 5 hectares, built in three phases over five years. 1.5–2 hours (50–76 km) by road from Ulaanbaatar. All images are design-stage visualisations.",
+        "Planned villa-led mountain wellness retreat in Gorkhi-Terelj National Park, Mongolia: 87 keys on 5 hectares — 47 private wellness villas and a three-storey Building A with an event hall and 40 hotel rooms — plus a wellness wing, lobby, 80-seat restaurant and staff housing. Everything opens together, target late 2029. 1.5–2 hours (50–76 km) by road from Ulaanbaatar. All images are design-stage visualisations.",
       image: `${BASE_URL}/renders/Scene 2.png`,
       address: {
         "@type": "PostalAddress",
@@ -121,14 +121,16 @@ const jsonLd = {
         "https://maps.app.goo.gl/zqn24hg8jnjqWhx47",
         "https://en.wikipedia.org/wiki/Gorkhi-Terelj_National_Park",
       ],
-      numberOfRooms: "47 private villas + 8 glamping pods (planned, three phases)",
+      numberOfRooms: 87,
       amenityFeature: [
         { "@type": "LocationFeatureSpecification", name: "Private villas", value: true },
         { "@type": "LocationFeatureSpecification", name: "Private sauna in every villa", value: true },
-        { "@type": "LocationFeatureSpecification", name: "Restaurant with juice and herbal tea bar", value: true },
-        { "@type": "LocationFeatureSpecification", name: "Pilates and yoga", value: true },
+        { "@type": "LocationFeatureSpecification", name: "Hotel rooms", value: true },
+        { "@type": "LocationFeatureSpecification", name: "Event hall", value: true },
+        { "@type": "LocationFeatureSpecification", name: "80-seat restaurant and terrace", value: true },
+        { "@type": "LocationFeatureSpecification", name: "Heated pool", value: true },
+        { "@type": "LocationFeatureSpecification", name: "Pilates studio", value: true },
         { "@type": "LocationFeatureSpecification", name: "Traditional Mongolian therapies", value: true },
-        { "@type": "LocationFeatureSpecification", name: "Glamping pods", value: true },
       ],
       contactPoint: {
         "@type": "ContactPoint",
@@ -146,7 +148,7 @@ const jsonLd = {
       name: "Terelj Wellness Resort Investment Opportunity",
       url: BASE_URL,
       description:
-        "Villa-led wellness resort in Gorkhi-Terelj National Park, Mongolia, open to investment partners. Mongolia had a record 847,170 foreign visitors in 2025 (+16.5% on 2024, National Statistics Office of Mongolia) and tourism revenue of $1.6B (Ministry of Environment and Tourism); the government targets 2 million visitors a year by 2030. Investment deck available on request.",
+        "Villa-led wellness resort in Gorkhi-Terelj National Park, Mongolia, open to investment partners. Preliminary development budget $28.7M base case (range $20–40M), with an estimated investor IRR of about 9–11% over 10 years depending on funding (December 2026 estimates, not guarantees). Mongolia welcomed its 1 millionth foreign visitor of 2026 on 9 December 2026.",
       areaServed: [
         { "@type": "Country", name: "China" },
         { "@type": "Country", name: "South Korea" },
@@ -178,7 +180,7 @@ const jsonLd = {
           name: "What is Terelj Wellness Resort?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Terelj Wellness Resort is a planned villa-led mountain wellness retreat in Gorkhi-Terelj National Park, Mongolia. It comprises 47 private wellness villas and 8 glamping pods on 5 hectares, built in three phases over five years, with about 90% of the land kept as natural grassland.",
+            text: "Terelj Wellness Resort is a planned villa-led mountain wellness retreat in Gorkhi-Terelj National Park, Mongolia. It comprises 87 keys on 5 hectares — 47 private wellness villas and 40 hotel rooms in a three-storey Building A with an event hall — plus a wellness wing, lobby, 80-seat restaurant and staff housing, with about 90% of the land kept as natural grassland. Everything opens together, with a target opening in late 2029.",
           },
         },
         {
@@ -191,10 +193,10 @@ const jsonLd = {
         },
         {
           "@type": "Question",
-          name: "What will be built in each phase?",
+          name: "What will be built, and when will it open?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Phase 1 (Year 1): 15 wellness villas with private sauna, a lobby, a reformer room, an 80-seat restaurant with juice and herbal tea bar, and an open-air platform for sunrise classes. Phase 2 (Years 2–3): 20 more villas, a traditional therapy centre with heated pool, and an organic greenhouse. Phase 3 (Years 4–5): 12 hot-spring villas, which depend on a planned geothermal well, and 8 solar-powered glamping pods. A main building with hotel rooms and an event hall is a separate later option, built only once villa demand is proven.",
+            text: "47 private wellness villas of about 70 sqm, each with a private sauna, deep bath and mountain glazing (some screen-free); Building A, three storeys, with an event hall on level 1 and 40 hotel rooms above for retreats, conferences and weddings; a wellness wing with treatment rooms, pilates studio, heated pool, sauna and herbal steam; a lobby, 80-seat restaurant and terrace, and staff housing. Everything opens together with full services from day one, with a target opening in late 2029. Next steps: operator site visit February–March 2027; term sheet, due diligence and signing in 2027; construction 2028–2029. A geothermal hot spring will be explored, subject to a geological survey.",
           },
         },
         {
@@ -210,7 +212,7 @@ const jsonLd = {
           name: "Is Terelj Wellness Resort open for investment?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. The project is open to investment partners. The investment deck, including financial projections and the proposed partnership structure, is available on request by emailing tserenbal.g@gmail.com, calling +976 9919 4118, or on WeChat (wxid_wu6xn6p3tid412).",
+            text: "Yes. The preliminary development budget is $28.7M base case (range $20–40M), about $330k per key, with an estimated investor IRR of about 9–11% over 10 years depending on funding (December 2026 estimates, before contractor quotes and operator review; not guarantees). Temuuleh Undarga LLC contributes the land rights, site works, design and permits; the investment partner funds development through Terelj Wellness Resort LLC (TWR). The investor receives its capital back plus an 8% annual preferred return first, then profits are shared. Detailed terms are shared with qualified investors on request: tserenbal.g@gmail.com, +976 9919 4118, or WeChat (wxid_wu6xn6p3tid412).",
           },
         },
         {
@@ -218,7 +220,7 @@ const jsonLd = {
           name: "Why invest in Mongolia's tourism sector?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Mongolia had a record 847,170 foreign visitors in 2025, up 16.5% on 2024 (National Statistics Office of Mongolia), and tourism revenue of $1.6B (Ministry of Environment and Tourism). The government targets 2 million visitors a year by 2030. Globally, wellness tourism grew 11.4% in 2024–25 and 15.6% in Asia (Global Wellness Institute). Gorkhi-Terelj is Mongolia's most visited national park, yet its accommodation is mostly camps and mid-range resorts, with one established luxury hotel.",
+            text: "Mongolia welcomed its 1 millionth foreign visitor of 2026 on 9 December 2026. Tourism revenue was $1.6B in 2025 (Ministry of Environment and Tourism), and the government targets 2 million visitors a year by 2030. Globally, wellness tourism grew 11.4% in 2024–25 and 15.6% in Asia (Global Wellness Institute). Gorkhi-Terelj is Mongolia's most visited national park, yet its accommodation is mostly camps and mid-range resorts, with one established luxury hotel.",
           },
         },
         {

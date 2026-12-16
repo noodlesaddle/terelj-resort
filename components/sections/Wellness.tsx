@@ -3,16 +3,14 @@
 import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "@/lib/LanguageContext";
 
-type Phase = "P1" | "P2" | "P3";
-
-// Activity list and phasing from the investment booklet, page 9.
-const categories: { id: string; items: Phase[] }[] = [
-    { id: "movement", items: ["P1", "P1", "P1"] },
-    { id: "heat", items: ["P1", "P1", "P2", "P2", "P3"] },
-    { id: "therapies", items: ["P1", "P2", "P2", "P2", "P2"] },
-    { id: "food", items: ["P1", "P1", "P2", "P2"] },
-    { id: "mind", items: ["P1", "P1", "P1", "P2"] },
-    { id: "nature", items: ["P1", "P1", "P3", "P3"] },
+// Number of activities listed per category; all open together from day one
+const categories: { id: string; count: number }[] = [
+    { id: "movement", count: 3 },
+    { id: "heat", count: 5 },
+    { id: "therapies", count: 5 },
+    { id: "food", count: 4 },
+    { id: "mind", count: 4 },
+    { id: "nature", count: 3 },
 ];
 
 const packages = ["cityReset", "steppeDetox", "winterSauna"];
@@ -48,10 +46,10 @@ export default function Wellness() {
                         <div key={cat.id} className={`bg-white p-8 rounded-lg transition-all duration-700 ${reveal}`} style={{ transitionDelay: `${index * 100}ms` }}>
                             <h3 className="text-xl md:text-2xl font-bold mb-6 tracking-tight">{t(`wellness.cat.${cat.id}`)}</h3>
                             <ul className="space-y-3">
-                                {cat.items.map((phase, i) => (
-                                    <li key={i} className="flex items-start justify-between gap-4 text-base font-light text-gray-700">
+                                {Array.from({ length: cat.count }, (_, i) => (
+                                    <li key={i} className="flex items-start text-base font-light text-gray-700">
+                                        <span className="inline-block w-1.5 h-1.5 bg-gray-400 rounded-full mr-3 mt-2.5 flex-shrink-0"></span>
                                         <span>{t(`wellness.${cat.id}.${i + 1}`)}</span>
-                                        <span className="flex-shrink-0 text-xs font-normal text-gray-500 border border-gray-300 rounded px-1.5 py-0.5 mt-0.5">{phase}</span>
                                     </li>
                                 ))}
                             </ul>
