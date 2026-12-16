@@ -277,8 +277,6 @@ export default function RootLayout({
         <meta name="citation_author" content="Terelj Wellness Resort" />
         <meta name="citation_online_date" content="2025" />
         <meta name="citation_language" content="en" />
-        {/* Preconnect for performance */}
-        <link rel="preconnect" href="https://o8qobnfpcwag5t2l.public.blob.vercel-storage.com" />
       </head>
       <body className="antialiased">
         <LanguageProvider>

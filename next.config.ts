@@ -25,8 +25,8 @@ const securityHeaders = [
       "style-src 'self' 'unsafe-inline'",
       // Images: self + data URIs for Next/Image placeholders
       "img-src 'self' data: blob:",
-      // Video hosted on Vercel blob storage
-      "media-src 'self' https://o8qobnfpcwag5t2l.public.blob.vercel-storage.com",
+      // Hero video is served from the site itself
+      "media-src 'self'",
       // Fonts served from self
       "font-src 'self'",
       // Connects: Next.js HMR in dev + Vercel analytics
@@ -47,6 +47,11 @@ const nextConfig: NextConfig = {
       {
         source: "/(.*)",
         headers: securityHeaders,
+      },
+      {
+        // Hero videos are versioned by file name, so they can be cached for a year
+        source: "/video/:file*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
     ];
   },
